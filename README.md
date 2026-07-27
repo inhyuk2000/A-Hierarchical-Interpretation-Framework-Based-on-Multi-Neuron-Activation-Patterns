@@ -7,6 +7,15 @@
 <br/>
 <br/>
 
+## 🏆 Award
+
+> **KCC 2025 Encouragement Award (장려상)**
+
+🏅 [Award Certificate](https://drive.google.com/file/d/1aU-uae0jrcig558qPGx4nDtew1k7Hyrt/view)
+
+<br/>
+<br/>
+
 # 1. Project Overview (프로젝트 개요)
 
 - **프로젝트 이름**: 딥러닝 해석을 위한 계층적 다중 뉴런 프레임워크 모델 개발
